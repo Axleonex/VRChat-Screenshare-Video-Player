@@ -1,0 +1,15 @@
+/build/
+world/Library/
+world/Logs/
+world/Obj/
+world/Temp/
+world/UserSettings/
+world/MemoryCaptures/
+*.csproj
+*.sln
+*.user
+*.pdb
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
